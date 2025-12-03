@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almaty IT College - Ведущий IT колледж Казахстана</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Almaty IT College</div>
+                    <div class="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+            <ul class="nav-links">
+                <li><a href="#about">О колледже</a></li>
+                <li><a href="#advantages">Преимущества</a></li>
+                <li><a href="#payment">Оплата</a></li>
+                <li><a href="#vendors">IT-вендоры</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#student-life">Студенческая жизнь</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <div class="carousel">
+        <div class="carousel-slide active slide-1">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1920&h=1080&fit=crop" alt="Coding">
+            <div class="carousel-content">
+                <h1>Добро пожаловать в Almaty IT College</h1>
+                <p>Ваш путь к успешной карьере в IT начинается здесь</p>
+                <button class="cta-button">Подать заявку</button>
+            </div>
+        </div>
+        <div class="carousel-slide slide-2">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&h=1080&fit=crop" alt="Team">
+            <div class="carousel-content">
+                <h1>Современное образование</h1>
+                <p>Обучение у ведущих специалистов индустрии</p>
+                <button class="cta-button">Узнать больше</button>
+            </div>
+        </div>
+        <div class="carousel-slide slide-3">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1920&h=1080&fit=crop" alt="Office">
+            <div class="carousel-content">
+                <h1>Практика с первого дня</h1>
+                <p>Реальные проекты и стажировки в IT компаниях</p>
+                <button class="cta-button">Наши программы</button>
+            </div>
+        </div>
+        <div class="carousel-dots">
+            <span class="dot active" onclick="changeSlide(0)"></span>
+            <span class="dot" onclick="changeSlide(1)"></span>
+            <span class="dot" onclick="changeSlide(2)"></span>
+        </div>
+    </div>
+
+ 
+    <section>
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Студентов</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Трудоустройство</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Партнеров</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Лет опыта</div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about">
+        <h2>О колледже</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Almaty IT College - ведущее учебное заведение Казахстана, специализирующееся на подготовке IT-специалистов мирового уровня.</p>
+                <p>Мы предлагаем современные образовательные программы, разработанные совместно с ведущими IT-компаниями. Наши выпускники успешно работают в крупнейших технологических компаниях Казахстана и мира.</p>
+                <p>Колледж оснащен современными компьютерными классами, лабораториями и коворкинг-пространствами для реализации студенческих проектов.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop" alt="IT Education">
+            </div>
+        </div>
+    </section>
+
+
+    <section id="advantages">
+        <h2>Наши преимущества</h2>
+        <div class="advantages-grid">
+            <div class="advantage-card">
+                <div class="advantage-icon"><img src="https://optim.tildacdn.pro/tild3236-3631-4966-b763-393533316437/-/resize/160x/-/format/webp/teacher.png.webp" alt=""></div>
+                <h3>Опытные преподаватели</h3>
+                <p>Преподаватели-практики с опытом работы в ведущих IT-компаниях</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon"><img src="https://optim.tildacdn.pro/tild3765-3439-4434-a662-656164376631/-/resize/160x/-/format/webp/enjoy.png.webp" alt=""></div>
+                <h3>Гарантия трудоустройства</h3>
+                <p>95% выпускников находят работу в течение 3 месяцев после окончания</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon"><img src="https://optim.tildacdn.pro/tild3230-6636-4438-b834-323232336133/-/resize/160x/-/format/webp/computing.png.webp" alt=""></div>
+                <h3>Современные технологии</h3>
+                <p>Изучение актуальных языков программирования и фреймворков</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon"><img src="https://optim.tildacdn.pro/tild3033-6434-4662-b832-393338303931/-/resize/160x/-/format/webp/target.png.webp" alt=""></div>
+                <h3>Партнерство с IT-компаниями</h3>
+                <p>Стажировки и проекты с реальными работодателями</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon"><img src="https://optim.tildacdn.pro/tild3831-3462-4435-b733-646339643436/-/resize/160x/-/format/webp/qualification.png.webp" alt=""></div>
+                <h3>Международные сертификаты</h3>
+                <p>Возможность получения сертификатов от мировых вендоров</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon"><img src="https://optim.tildacdn.pro/tild3864-3864-4666-b333-386334316336/-/resize/160x/-/format/webp/innovation.png.webp" alt=""></div>
+                <h3>English for IT</h3>
+                <p>Специализированные курсы технического английского</p>
+            </div>
+                        <div class="advantage-card">
+                <div class="advantage-icon"><img src="https://optim.tildacdn.pro/tild6363-3165-4864-b531-656638343763/-/resize/160x/-/format/webp/communities.png.webp" alt=""></div>
+                <h3>Самое большое IT-комьюнити Казахстана</h3>
+                <p>Специализированные курсы технического английского</p>
+            </div>
+                        <div class="advantage-card">
+                <div class="advantage-icon"><img src="https://optim.tildacdn.pro/tild3163-6261-4564-b237-366563323162/-/resize/160x/-/format/webp/book.png.webp" alt=""></div>
+                <h3>Образовательные программы:</h3>
+                <p>1 Программное обеспечение
+2 Вычислительная техника и информационные сети</p>
+            </div>
+        </div>
+    </section>
+
+  
+    <section id="payment">
+        <h2>Гибкая система оплаты</h2>
+        <div class="payment-options">
+            <div class="payment-card">
+                <h3>💳 Единовременная оплата</h3>
+                <p>Скидка 10% при оплате за весь год обучения</p>
+            </div>
+            <div class="payment-card">
+                <h3>📅 Помесячная оплата</h3>
+                <p>Удобная рассрочка на весь период обучения без переплат</p>
+            </div>
+            <div class="payment-card">
+                <h3>🎓 Образовательный кредит</h3>
+                <p>Партнерство с банками для получения льготного кредита</p>
+            </div>
+
+        </div>
+    </section>
+
+ 
+    <section id="vendors">
+        <h2>IT-вендора</h2>
+        <div class="vendors-grid">
+            <div class="vendor-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft">
+            </div>
+            <div class="vendor-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg" alt="Cisco">
+            </div>
+            <div class="vendor-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/50/Oracle_logo.svg" alt="Oracle">
+            </div>
+            <div class="vendor-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS">
+            </div>
+            <div class="vendor-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google">
+            </div>
+            <div class="vendor-logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM">
+            </div>
+        </div>
+    </section>
+
+  
+    <section id="projects">
+        <h2>Проекты Astana IT</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1557821552-17105176677c?w=600&h=400&fit=crop" alt="E-commerce">
+                </div>
+                <div class="project-info">
+                    <h3>E-commerce платформа</h3>
+                    <p>Разработка полнофункционального интернет-магазина с системой оплаты и доставки</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Mobile App">
+                </div>
+                <div class="project-info">
+                    <h3>Мобильное приложение</h3>
+                    <p>Создание кросс-платформенного приложения для iOS и Android</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop" alt="AI">
+                </div>
+                <div class="project-info">
+                    <h3>AI чат-бот</h3>
+                    <p>Разработка интеллектуального помощника с использованием машинного обучения</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&h=400&fit=crop" alt="Cloud">
+                </div>
+                <div class="project-info">
+                    <h3>Cloud решения</h3>
+                    <p>Проектирование и развертывание облачной инфраструктуры</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&h=400&fit=crop" alt="Security">
+                </div>
+                <div class="project-info">
+                    <h3>Кибербезопасность</h3>
+                    <p>Анализ уязвимостей и защита информационных систем</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Data">
+                </div>
+                <div class="project-info">
+                    <h3>Data Analytics</h3>
+                    <p>Анализ больших данных и создание дашбордов визуализации</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="student-life">
+        <h2>Студенческая жизнь</h2>
+        <div class="student-gallery">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&h=400&fit=crop" alt="Hackathon">
+                <span>Хакатоны</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop" alt="Conference">
+                <span>IT конференции</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600&h=400&fit=crop" alt="Sports">
+                <span>Спортивные мероприятия</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&h=400&fit=crop" alt="Club">
+                <span>Студенческий клуб</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=600&h=400&fit=crop" alt="Excursion">
+                <span>Экскурсии в IT компании</span>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=600&h=400&fit=crop" alt="Meetup">
+                <span>Meetup встречи</span>
+            </div>
+                        <div class="gallery-item">
+                <img src="https://th.bing.com/th/id/R.067dd10c37e1a977565a316dd36bf18c?rik=T3zy2Rslp0avFw&pid=ImgRaw&r=0" alt="Hackathon">
+                <span>Gaming зона</span>
+            </div>
+                        <div class="gallery-item">
+                <img src="https://npr.brightspotcdn.com/dims4/default/8123128/2147483647/strip/true/crop/1920x1080+0+0/resize/880x495!/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fa9%2F2b%2Fea3aba9b4f77be9c2fe5471bd423%2Fnew-philadelphia-guitar-gabe-winn.jpg" alt="Hackathon">
+                <span>Music Jam</span>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" >
+        <h2>Контакты</h2>
+        <div class="contact-content">
+            <div class="contact-form">
+                <input type="text" placeholder="Ваше имя" />
+                <input type="email" placeholder="Email" />
+                <input type="tel" placeholder="Телефон" />
+                <textarea rows="5" placeholder="Ваше сообщение"></textarea>
+                <button>Отправить</button>
+                                <div class="contact-item" style="margin-top: 20px;">
+                    <span class="contact-icon" >📞</span>
+                    <div>
+                        <strong>Телефон:</strong><br>
+                        +7 (7172) 123-456<br>
+                        +7 (701) 234-5678
+                    </div>
+                </div>
+                 <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div>
+                        <strong>Адрес:</strong><br>
+                        г. Алматы, пр. Мангилик Ел, 55/21
+                    </div>
+                </div>
+            </div>
+            <div class="contact-info">
+              <div class="map-container">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1453.338876085547!2d76.91355205371647!3d43.23721555125554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3883692f0279a0c5%3A0x7970edb08b2ffdce!2sInnovative%20Technical%20College!5e0!3m2!1sen!2skz!4v1764790179531!5m2!1sen!2skz"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer style="margin-top: 70px;">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Almaty IT College</h3>
+                <p>Лучшее IT образование в Казахстане. Готовим специалистов будущего.</p>
+<div class="social-links">
+    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+    <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+</div>
+
+            </div>
+            <div class="footer-section">
+                <h3>Обучение</h3>
+                <ul>
+                    <li><a href="#">Программы обучения</a></li>
+                    <li><a href="#">Расписание</a></li>
+                    <li><a href="#">Преподаватели</a></li>
+                    <li><a href="#">Онлайн курсы</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Поступающим</h3>
+                <ul>
+                    <li><a href="#">Как поступить</a></li>
+                    <li><a href="#">Документы</a></li>
+                    <li><a href="#">Стоимость обучения</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>О колледже</h3>
+                <ul>
+                    <li><a href="#">Новости</a></li>
+                    <li><a href="#">Партнеры</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Almaty IT College. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script>
+      
+let currentSlide = 0;
+const slides = document.querySelectorAll('.carousel-slide');
+const dots = document.querySelectorAll('.dot');
+
+function showSlide(n) {
+    if (n < 0) n = slides.length - 1;
+    if (n >= slides.length) n = 0;
+
+    slides.forEach(slide => slide.classList.remove("active"));
+    dots.forEach(dot => dot.classList.remove("active"));
+
+    slides[n].classList.add("active");
+    dots[n].classList.add("active");
+
+    currentSlide = n;
+}
+
+function changeSlide(n) {
+    showSlide(n);
+}
+
+
+let startX = 0;
+let endX = 0;
+
+const carousel = document.querySelector(".carousel");
+
+
+carousel.addEventListener("touchstart", (e) => {
+    startX = e.touches[0].clientX;
+});
+
+
+carousel.addEventListener("touchend", (e) => {
+    endX = e.changedTouches[0].clientX;
+    handleSwipe();
+});
+
+
+carousel.addEventListener("mousedown", (e) => {
+    startX = e.clientX;
+});
+
+carousel.addEventListener("mouseup", (e) => {
+    endX = e.clientX;
+    handleSwipe();
+});
+
+function handleSwipe() {
+    const diff = startX - endX;
+
+    if (Math.abs(diff) > 50) { 
+        if (diff > 0) {
+            
+            showSlide(currentSlide + 1);
+        } else {
+            
+            showSlide(currentSlide - 1);
+        }
+    }
+}
+
+
+
+
+      
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+       
+        document.querySelector('.contact-form button').addEventListener('click', (e) => {
+            e.preventDefault();
+            alert('Спасибо за ваше обращение! Мы свяжемся с вами в ближайшее время.');
+        });
+            function toggleMenu() {
+        document.querySelector('.nav-links').classList.toggle('active');
+    }
+    </script>
+</body>
+</html>
